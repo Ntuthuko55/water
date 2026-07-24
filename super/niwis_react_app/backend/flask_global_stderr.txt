@@ -1,0 +1,456 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://168.172.188.114:5001
+Press CTRL+C to quit
+127.0.0.1 - - [24/Jul/2026 11:15:08] "GET /api/health HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:18:19] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:18:19] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:18:19] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:18:19] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:18:20] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:18:20] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:18:20] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:18:20] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:18:23] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:18:23] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:18:23] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:18:23] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:27:43] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:27:43] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:27:43] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:27:43] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:27:44] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:27:44] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:27:49] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:27:49] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:27:49] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:27:49] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:27:50] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:27:50] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:28:13] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:28:13] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:28:13] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:28:13] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:28:14] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:28:14] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:28:31] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:28:31] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:28:31] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:28:31] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:28:31] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:28:31] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:28:46] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:28:46] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:28:46] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:28:46] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:28:47] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:28:47] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:05] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:05] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:29:05] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:29:05] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:05] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:05] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:42] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:42] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:42] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:42] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:43] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:43] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:48] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:48] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:48] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:29:48] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:50] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:50] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:50] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:29:50] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:32:38] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:32:38] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:32:38] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:32:38] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:32:38] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:32:38] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:32:38] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:32:38] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:32:47] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:32:47] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:32:47] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:32:47] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:32:47] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:32:47] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:32:47] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:32:47] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:32:59] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:32:59] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:32:59] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:32:59] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:32:59] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:32:59] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:32:59] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jul/2026 11:32:59] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:33:06] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:33:06] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:33:06] "POST /api/predict HTTP/1.1" 200 -
+C:\Users\student\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py:2742: UserWarning: X has feature names, but LinearRegression was fitted without feature names
+  warnings.warn(
+127.0.0.1 - - [24/Jul/2026 11:33:07] "POST /api/predict HTTP/1.1" 200 -

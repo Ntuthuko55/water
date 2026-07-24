@@ -1,0 +1,171 @@
+body, .gradio-container {
+    background: #02070f !important;
+    color: #e7eef9;
+}
+
+.niwis-app {
+    background:
+        radial-gradient(circle at top left, rgba(22, 78, 140, 0.16), transparent 24%),
+        radial-gradient(circle at top right, rgba(8, 126, 145, 0.10), transparent 28%),
+        linear-gradient(140deg, #030814 0%, #04101f 45%, #01050b 100%);
+    color: #eaeef7;
+    min-height: 100vh;
+}
+
+.niwis-shell {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 1rem;
+    background: transparent;
+}
+
+.glass-panel {
+    background: rgba(8, 16, 30, 0.84);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+    border-radius: 20px;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.34);
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.kpi-card {
+    padding: 16px;
+    background: rgba(7, 13, 25, 0.95);
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.06);
+}
+
+.kpi-label {
+    color: #9db0cf;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.kpi-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-top: 0.4rem;
+}
+
+.section-title {
+    color: #ffffff;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+}
+
+.expert-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.expert-card {
+    padding: 14px;
+    border-radius: 16px;
+    background: rgba(6, 11, 22, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.expert-card h4 {
+    margin: 0 0 8px 0;
+    color: #ffffff;
+}
+
+.expert-card p {
+    margin: 8px 0;
+    color: #d9e5f5;
+}
+
+.recommendations-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.recommendation-card {
+    background: rgba(7, 12, 24, 0.92);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 16px;
+    padding: 14px;
+}
+
+.recommendation-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.recommendation-sector {
+    color: #4cc9f0;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.recommendation-title {
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.recommendation-priority {
+    color: #ef4444;
+    border: 1px solid rgba(239,68,68,0.4);
+    border-radius: 999px;
+    padding: 3px 8px;
+    font-size: 0.8rem;
+}
+
+.recommendation-body {
+    color: #d9e5f5;
+    line-height: 1.45;
+}
+
+#root .gradio-container,
+.gradio-container {
+    background: #02070f !important;
+}
+
+.gradio-container .plot-container,
+.gradio-container .svelte-1g18huc,
+.gradio-container .block,
+.gradio-container .gr-block {
+    background: rgba(8, 16, 30, 0.92) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+}
+
+.gradio-container .plot-container .js-plotly-plot,
+.gradio-container .plot-container .plotly {
+    background: transparent !important;
+}
+
+.gradio-container .block {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+}
+
+@media (max-width: 1200px) {
+    .kpi-grid,
+    .expert-grid,
+    .recommendations-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 720px) {
+    .kpi-grid,
+    .expert-grid,
+    .recommendations-grid {
+        grid-template-columns: 1fr;
+    }
+}

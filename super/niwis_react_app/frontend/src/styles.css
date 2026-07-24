@@ -1,0 +1,249 @@
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #02070f;
+  color: #eef4ff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.niwis-app {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(16, 81, 155, 0.18), transparent 24%),
+    radial-gradient(circle at top right, rgba(20, 150, 160, 0.10), transparent 30%),
+    linear-gradient(135deg, #02070f 0%, #06111e 45%, #01040a 100%);
+}
+
+.niwis-shell {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 22px;
+  margin-bottom: 16px;
+}
+
+.hero-title {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.hero-subtitle {
+  color: #a6b7d7;
+}
+
+.status-pill {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(10, 18, 34, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 16px;
+}
+
+.control-card,
+.content-area {
+  min-width: 0;
+}
+
+.glass-panel {
+  background: rgba(8, 16, 30, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px);
+}
+
+.control-card {
+  padding: 16px;
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #dbeafe;
+  font-size: 0.92rem;
+}
+
+input, select {
+  width: 100%;
+  background: rgba(8, 16, 30, 0.92);
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.section-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.consensus-card {
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.consensus-row {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+}
+
+.consensus-value {
+  font-size: 2.3rem;
+  font-weight: 800;
+}
+
+.consensus-meta {
+  color: #dbeafe;
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.kpi-card {
+  padding: 14px;
+}
+
+.kpi-label {
+  font-size: 0.78rem;
+  color: #9eb1d1;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.kpi-value {
+  margin-top: 8px;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.chart-card {
+  padding: 10px;
+}
+
+.expert-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.expert-card {
+  padding: 14px;
+}
+
+.expert-card h4 {
+  margin: 0 0 8px;
+}
+
+.expert-card p {
+  margin: 8px 0;
+  color: #dbeafe;
+}
+
+.recommendations-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.recommendation-card {
+  padding: 14px;
+}
+
+.recommendation-card-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.recommendation-sector {
+  color: #4cc9f0;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.recommendation-title {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.recommendation-priority {
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  color: #ff8a8a;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 0.78rem;
+}
+
+.recommendation-body {
+  margin-top: 10px;
+  color: #dbeafe;
+}
+
+@media (max-width: 1200px) {
+  .dashboard-grid,
+  .chart-grid,
+  .expert-grid,
+  .recommendations-grid,
+  .kpi-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .chart-grid,
+  .expert-grid,
+  .recommendations-grid,
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
